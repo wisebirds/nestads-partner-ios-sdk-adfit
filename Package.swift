@@ -12,14 +12,14 @@ let package = Package(
     )
   ],
   dependencies: [
-    .package(url: "https://github.com/wisebirds/nestads-partner-ios-sdk-core", from: "1.0.0"),
+    .package(url: "https://github.com/wisebirds/nestads-partner-ios-sdk-core", from: "1.1.0"),
     .package(url: "https://github.com/adfit/adfit-spm.git", from: "3.22.2")
   ],
   targets: [
     .binaryTarget(
       name: "NestAdsPartnerAdFit",
-      url: "https://github.com/wisebirds/nestads-partner-ios-sdk-adfit/releases/download/1.0.0/NestAdsPartnerAdFit.xcframework.zip",
-      checksum: "c51d4e54ca1e3900f65f0bfb76fc6dd510d6ded5b81bb8e0adb7dd2360767196"
+      url: "https://github.com/wisebirds/nestads-partner-ios-sdk-adfit/releases/download/1.1.0/NestAdsPartnerAdFit.xcframework.zip",
+      checksum: "3c1d181893cda270b41c12ac2ad032e65fe339599a401a566c9545fc9a2b0874"
     ),
     .target(
       name: "NestAdsPartnerAdFitWrapper",
